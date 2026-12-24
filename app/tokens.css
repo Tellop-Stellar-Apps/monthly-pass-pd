@@ -1,0 +1,83 @@
+/*
+ * The look of Monthly Pass: a club's plastic card on warm white paper. The card
+ * is electric cobalt (the `sidebar` names), and the one spark of lime is the
+ * period that is running now. Amber (`accent`) says that a fee is due.
+ *
+ * The app is light. The .dark set is the same card on a dark desk, kept for
+ * later: nothing in the app turns it on.
+ */
+
+:root {
+  color-scheme: light;
+  --background: #f8f4ea;
+  --foreground: #12173a;
+  --card: #fffdf8;
+  --card-foreground: #12173a;
+  --popover: #fffdf8;
+  --popover-foreground: #12173a;
+  --primary: #1d3bff;
+  --primary-foreground: #ffffff;
+  --secondary: #e3e7ff;
+  --secondary-foreground: #12173a;
+  --muted: #efe9da;
+  --muted-foreground: #54597a;
+  --accent: #ffcf86;
+  --accent-foreground: #12173a;
+  --destructive: #b32424;
+  --destructive-foreground: #ffffff;
+  --border: #d9d1bd;
+  --input: #8c8670;
+  --ring: #1d3bff;
+  --chart-1: #1d3bff;
+  --chart-2: #c2570c;
+  --chart-3: #6574c9;
+  --chart-4: #857e68;
+  --chart-5: #12173a;
+  --sidebar: #1d3bff;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #1d3bff;
+  --sidebar-accent: #c9ff2f;
+  --sidebar-accent-foreground: #12173a;
+  --sidebar-border: #93a2ff;
+  --sidebar-ring: #ffffff;
+  --radius: 12px;
+  --shadow: 0 1px 2px rgba(18, 23, 58, 0.16), 0 22px 44px -24px rgba(18, 23, 58, 0.5);
+}
+
+.dark {
+  --background: #0c0f24;
+  --foreground: #f6f2e6;
+  --card: #151a38;
+  --card-foreground: #f6f2e6;
+  --popover: #151a38;
+  --popover-foreground: #f6f2e6;
+  --primary: #9aa8ff;
+  --primary-foreground: #0c0f24;
+  --secondary: #252c5c;
+  --secondary-foreground: #f6f2e6;
+  --muted: #1f2546;
+  --muted-foreground: #b6bad6;
+  --accent: #6a4408;
+  --accent-foreground: #f6f2e6;
+  --destructive: #ff9a92;
+  --destructive-foreground: #2a0503;
+  --border: #353c69;
+  --input: #7a81ae;
+  --ring: #c9ff2f;
+  --chart-1: #9aa8ff;
+  --chart-2: #ffb45c;
+  --chart-3: #7c8bf0;
+  --chart-4: #979cc0;
+  --chart-5: #f6f2e6;
+  --sidebar: #2f4aff;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #1d3bff;
+  --sidebar-accent: #c9ff2f;
+  --sidebar-accent-foreground: #12173a;
+  --sidebar-border: #a5b1ff;
+  --sidebar-ring: #ffffff;
+  --radius: 12px;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 22px 44px -24px rgba(0, 0, 0, 0.9);
+}
